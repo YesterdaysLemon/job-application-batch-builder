@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Job Application Batches"
+  short_description: "Tailor and verify complete job application batches"
+  default_prompt: "Use $build-job-application-batches to research target roles and create tailored, evidence-based resumes and cover letters."

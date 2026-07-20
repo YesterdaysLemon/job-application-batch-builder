@@ -1,0 +1,35 @@
+# Candidate and generated application data
+applications/
+application-batches/
+candidate-data/
+generated/
+output/
+private/
+resumes/
+*.doc
+*.docx
+*.pdf
+*.zip
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Build output
+build/
+dist/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

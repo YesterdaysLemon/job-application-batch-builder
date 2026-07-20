@@ -1,0 +1,42 @@
+{
+  "name": "job-application-batch-builder",
+  "version": "0.1.0",
+  "description": "Create truthful, tailored resume and cover-letter batches from verified candidate evidence and current job postings.",
+  "author": {
+    "name": "Alireza Afshan",
+    "url": "https://github.com/YesterdaysLemon"
+  },
+  "homepage": "https://job-application-batch-builder.alirezaafshan4.chatgpt.site",
+  "repository": "https://github.com/YesterdaysLemon/job-application-batch-builder",
+  "keywords": [
+    "job-search",
+    "resume",
+    "cover-letter",
+    "career",
+    "documents"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Job Application Batch Builder",
+    "shortDescription": "Research and tailor truthful application batches.",
+    "longDescription": "Map verified candidate evidence to current roles, create ATS-readable resume and cover-letter pairs, flag unsupported gaps, and audit DOCX/PDF output before packaging.",
+    "developerName": "Alireza Afshan",
+    "category": "Productivity",
+    "capabilities": [
+      "Research",
+      "Write"
+    ],
+    "websiteURL": "https://job-application-batch-builder.alirezaafshan4.chatgpt.site",
+    "privacyPolicyURL": "https://job-application-batch-builder.alirezaafshan4.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://job-application-batch-builder.alirezaafshan4.chatgpt.site/terms",
+    "defaultPrompt": [
+      "Turn my resume, GitHub, and target jobs into a tailored application batch.",
+      "Find and rank entry-level jobs, then draft evidence-based resumes and cover letters.",
+      "Audit my application batch for unsupported claims and broken DOCX/PDF output."
+    ],
+    "brandColor": "#14231F",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  }
+}
